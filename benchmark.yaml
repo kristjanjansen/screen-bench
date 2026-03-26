@@ -1,0 +1,17 @@
+id: screen
+name: Screen
+type: mcq
+data: data/questions.json
+format: json
+
+question_field: question
+choices_field: choices
+
+prompt: |
+  {question}
+
+  {choices}
+
+  Answer with only the letter (A, B, C, or D). No explanation.
+
+max_tokens: 16

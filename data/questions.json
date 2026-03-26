@@ -1,0 +1,62 @@
+[
+  {
+    "id": "s1",
+    "question": "Mis keeles on lause: \"Ma armastan sind\"?",
+    "choices": ["Soome keel", "Läti keel", "Eesti keel", "Leedu keel"],
+    "answer": "C"
+  },
+  {
+    "id": "s2",
+    "question": "Milline on tegusõna \"olema\" oleviku ainsuse esimene pööre?",
+    "choices": ["oled", "olen", "oleme", "on"],
+    "answer": "B"
+  },
+  {
+    "id": "s3",
+    "question": "Mis aastaaeg tuleb Eestis pärast talve?",
+    "choices": ["Suvi", "Sügis", "Kevad", "Talv"],
+    "answer": "C"
+  },
+  {
+    "id": "s4",
+    "question": "Lõpeta lause: \"Poiss läks poodi, et osta ___\". Milline sõnavorm on õige?",
+    "choices": ["piim", "piima", "piimale", "piimast"],
+    "answer": "B"
+  },
+  {
+    "id": "s5",
+    "question": "Mida tähendab väljend \"käsi peseb kätt\"?",
+    "choices": ["Tuleb käsi puhtaks pesta", "Üks teene teise vastu", "Käsitöö on oluline", "Käed on külmad"],
+    "answer": "B"
+  },
+  {
+    "id": "s6",
+    "question": "Milline lause on grammatiliselt õige?",
+    "choices": ["Ma läksin eile poest", "Ma läksin eile poodi", "Ma läksin eile poes", "Ma läksin eile poega"],
+    "answer": "B"
+  },
+  {
+    "id": "s7",
+    "question": "Mis on sõna \"raamatukogu\" tähendus?",
+    "choices": ["Raamatupood", "Koht, kust saab raamatuid laenutada", "Raamatute trükkimise koht", "Kooli klassiruum"],
+    "answer": "B"
+  },
+  {
+    "id": "s8",
+    "question": "Loe lauset: \"Ilm on täna väga külm ja sajab lund.\" Milline aastaaeg see tõenäoliselt on?",
+    "choices": ["Suvi", "Kevad", "Talv", "Sügis"],
+    "answer": "C"
+  },
+  {
+    "id": "s9",
+    "question": "Milline on sõna \"suur\" ülivõrre?",
+    "choices": ["suurim", "suurem", "suuremalt", "suuresti"],
+    "answer": "A"
+  },
+  {
+    "id": "s10",
+    "question": "Mida tähendab lause: \"Tal on kõrge palavik ja ta köhib\"?",
+    "choices": ["Ta on näljane", "Ta on haige", "Ta on väsinud", "Ta on kurb"],
+    "answer": "B"
+  }
+]
