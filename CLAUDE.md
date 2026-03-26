@@ -22,10 +22,3 @@ First gate in the model discovery workflow. Models scoring below 60% (3/5) are e
 | `data/questions.json` | 5 screening questions with A/B/C/D choices |
 | `score.py` | Letter-match scoring, single round, outputs 0–100 |
 
-## Running
-
-```bash
-lr -m <model_id> -b /path/to/screen-bench
-```
-
-See [leaderboard-runner CLAUDE.md](../leaderboard-runner/CLAUDE.md) for the full benchmark contract.
